@@ -1,6 +1,6 @@
 # Tehnika Lesson Materials
 
-These materials accompany the Tehnika8 lessons. The lesson page brings together the CADCraft app, video tutorials, and classroom slides. [Open the CADCraft lessons](https://ggosnovefuzine.github.io/tehnika8/cadcraft-navodila.html)
+These materials accompany the Tehnika8 lessons. The lesson page brings together the Tehnika8 app, video tutorials, and classroom slides. 
 
 ## Copyright and permitted use
 
